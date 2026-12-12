@@ -878,7 +878,7 @@ img { max-width: 100%; display: block; }
 }
 
 .back-link:hover {
-  color: #fce49b;
+  color: #d4130c;
   transform: translateX(-5px); /* Сдвиг влево при наведении */
 }
 
