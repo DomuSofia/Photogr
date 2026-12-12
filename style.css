@@ -863,3 +863,34 @@ img { max-width: 100%; display: block; }
   font-family: "Cuprum", sans-serif; font-size: 1rem; font-weight: 700; color: #fff; cursor: pointer; transition: background 0.3s, transform 0.2s;
 }
 .modal__submit:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+/* ---------- Кнопка "На главную" ---------- */
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gold);
+  text-decoration: none;
+  font-family: "Russo One", sans-serif;
+  font-size: 1rem;
+  margin-bottom: 40px; /* Отступ до контента */
+  transition: color 0.2s, transform 0.2s;
+}
+
+.back-link:hover {
+  color: #fce49b;
+  transform: translateX(-5px); /* Сдвиг влево при наведении */
+}
+
+.back-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* На мобильных делаем отступ поменьше */
+@media (max-width: 768px) {
+  .back-link {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+  }
+}
