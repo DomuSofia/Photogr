@@ -869,17 +869,17 @@ img { max-width: 100%; display: block; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--gold);
+  color: var(--accent); /* Красный цвет (как у кнопки "Написать мне") */
   text-decoration: none;
   font-family: "Russo One", sans-serif;
   font-size: 1rem;
-  margin-bottom: 40px; /* Отступ до контента */
+  margin-bottom: 40px; 
   transition: color 0.2s, transform 0.2s;
 }
 
 .back-link:hover {
-  color: #d4130c;
-  transform: translateX(-5px); /* Сдвиг влево при наведении */
+  color: var(--accent-hover); /* Светло-красный при наведении */
+  transform: translateX(-5px); /* Остается сдвиг влево */
 }
 
 .back-link svg {
